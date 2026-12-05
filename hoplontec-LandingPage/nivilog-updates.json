@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "ios": {
+    "enabled": false,
+    "minimum": {
+      "version": "1.0.1",
+      "build": 5
+    },
+    "latest": {
+      "version": "1.0.1",
+      "build": 5
+    }
+  },
+  "android": {
+    "enabled": false,
+    "minimum": {
+      "version": "1.0.1",
+      "build": 5
+    },
+    "latest": {
+      "version": "1.0.1",
+      "build": 5
+    }
+  }
+}
