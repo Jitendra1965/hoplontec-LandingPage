@@ -14,7 +14,7 @@ Hoplontec Inc ("Hoplontec", "we", "us") publishes NiviLog, a personal food and w
 
 **Website:** [hoplontec.io](https://hoplontec.io)
 
-**Public copy of this policy:** [hoplontec.io](https://hoplontec.io/nivilog-privacy.html)
+**Public copy of this policy:** [Read the published policy](https://hoplontec.io/nivilog-privacy.html)
 
 ## Your choices before you start
 

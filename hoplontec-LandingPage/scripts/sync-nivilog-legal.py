@@ -58,7 +58,7 @@ def sync(source):
             values = {
                 'PUBLISHER': 'Hoplontec Inc', 'ADDRESS': '1111B S Governors Ave #87194, Dover, DE 19904, USA',
                 'CONTACT': '[Formulario de contacto](https://hoplontec.io/contact.html)' if es else '[Contact form](https://hoplontec.io/contact.html)',
-                'POLICY_LINK': f'[hoplontec.io](https://hoplontec.io/nivilog-privacy{suffix}.html)',
+                'POLICY_LINK': f"[{'Leer la política publicada' if es else 'Read the published policy'}](https://hoplontec.io/nivilog-privacy{suffix}.html)",
                 'PRIVACY_REFERENCE': f'https://hoplontec.io/nivilog-privacy{suffix}.html',
                 'PRIVACY_VERSION': PRIVACY_VERSION, 'TERMS_VERSION': TERMS_VERSION,
                 'PUBLICATION_STATUS': 'Esta versión se aplica cuando la aceptas en NiviLog.' if es else 'This version applies when you accept it in NiviLog.',

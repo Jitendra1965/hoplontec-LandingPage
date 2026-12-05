@@ -14,7 +14,7 @@ Hoplontec Inc («Hoplontec», «nosotros») publica NiviLog, un diario personal 
 
 **Sitio web:** [hoplontec.io](https://hoplontec.io)
 
-**Copia pública de esta política:** [hoplontec.io](https://hoplontec.io/nivilog-privacy-es.html)
+**Copia pública de esta política:** [Leer la política publicada](https://hoplontec.io/nivilog-privacy-es.html)
 
 ## Tus opciones antes de empezar
 
