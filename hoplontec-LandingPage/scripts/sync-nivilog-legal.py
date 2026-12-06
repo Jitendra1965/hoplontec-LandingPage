@@ -9,7 +9,7 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parent.parent
-PRIVACY_VERSION = '2026-12-05.1'
+PRIVACY_VERSION = '2026-12-06.1'
 TERMS_VERSION = '2026-11-25.2'
 
 
