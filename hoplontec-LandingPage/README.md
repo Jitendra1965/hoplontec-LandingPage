@@ -49,7 +49,7 @@ December 6 validation: both languages checked in Chrome at 320, 390, 768, 1024 a
 
 ## NiviLog legal pages
 
-The English and Spanish legal pages mirror app privacy version **2026-12-06.2** and terms version **2026-11-25.2**, including regional catalog downloads, device-only Apple Health context and optional 90-day offline history. The applicability notice matches the app: this version applies when accepted in NiviLog. Downloadable rendered Markdown copies are in `assets/legal`. Keep these copies synchronized using `scripts/sync-nivilog-legal.py`; no analytics are added to legal pages.
+The English and Spanish legal pages mirror app privacy version **2026-12-06.3** and terms version **2026-11-25.2**, including regional catalog downloads, device-only Apple Health context and optional 90-day offline history. The applicability notice matches the app: this version applies when accepted in NiviLog. Downloadable rendered Markdown copies are in `assets/legal`. Keep these copies synchronized using `scripts/sync-nivilog-legal.py`; no analytics are added to legal pages.
 
 ## NiviLog feedback (English and Spanish)
 
