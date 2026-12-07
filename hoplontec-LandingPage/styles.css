@@ -173,3 +173,40 @@ h1 em,.page-intro h1 em{letter-spacing:inherit}
   }
 }
 @media(max-width:48rem){.nivi-video-grid{margin-bottom:3rem}}
+
+/* NiviLog bilingual feature overview. Keep layout changes scoped to its pages. */
+.nivi-page-tools{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding-top:1.5rem}
+.nivi-page-tools .product-breadcrumb{padding-top:0}
+.nivi-language{display:flex;flex-wrap:wrap;gap:.25rem;border:1px solid var(--line);border-radius:30px;padding:.25rem}
+.nivi-language a{display:inline-flex;min-height:44px;align-items:center;padding:.5rem 1rem;border-radius:24px;font-size:.875rem}
+.nivi-language a[aria-current=page]{background:var(--green);color:var(--ivory)}
+.nivi-language a:hover:not([aria-current=page]){background:var(--pale)}
+.nivi-feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+.nivi-feature-card{min-width:0;padding:clamp(1.25rem,3vw,2rem);border:1px solid #bfd2c2;border-radius:20px;background:#e9eee2}
+.nivi-feature-card .eyebrow{margin-bottom:1rem;justify-content:flex-start;letter-spacing:.08em;line-height:1.7}
+.nivi-feature-card h3{font-size:clamp(1.25rem,2vw,1.5rem);line-height:1.35;letter-spacing:-.02em;margin:0 0 1rem;font-weight:600}
+.nivi-feature-card p:not(.eyebrow),.nivi-feature-detail p:not(.eyebrow),.nivi-comfort p:not(.eyebrow){line-height:1.8;color:var(--muted);margin:0 0 1rem}
+.nivi-feature-card p:last-child{margin-bottom:0}
+.nivi-feature-card .nivi-small{font-size:.875rem}
+.nivi-latest{padding-top:2.5rem;border-top:1px solid var(--line)}
+.nivi-latest>.eyebrow{background:var(--green);color:var(--ivory);border-radius:8px;padding:.65rem 1rem;display:inline-flex;line-height:1.7;max-width:100%}
+.nivi-country-list{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1.25rem 0}
+.nivi-country-list li{padding:.35rem .65rem;border:1px solid #bfd2c2;border-radius:20px;background:var(--ivory);font-size:.8125rem;line-height:1.6}
+.nivi-feature-detail{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(2rem,5vw,4rem);align-items:center;padding:3rem 0;border-bottom:1px solid var(--line);scroll-margin-top:2rem}
+.nivi-feature-detail h3,.nivi-comfort h2{font-size:clamp(1.75rem,3vw,2.5rem);line-height:1.25;letter-spacing:-.035em;font-weight:500;margin:0 0 1.5rem}
+.nivi-feature-detail .nivi-feature-note{padding:1rem 1.25rem;background:var(--pale);border-radius:12px;font-size:.9375rem}
+.nivi-update-figure{margin:0;min-width:0}
+.nivi-update-figure a{display:flex;justify-content:center;align-items:center;padding:1rem;background:#e3ece0;border-radius:20px;min-width:0}
+.nivi-update-figure a:hover{background:#d8e5d5}
+.nivi-update-figure img{display:block;max-width:100%;width:auto;height:auto;max-height:570px;object-fit:contain;border-radius:12px}
+.nivi-update-figure figcaption{font-size:.8125rem;line-height:1.7;color:var(--muted);margin-top:1rem}
+.nivi-media-note{font-size:.875rem;color:var(--muted);line-height:1.7;margin:-2rem 0 4rem}
+.nivi-comfort{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem;padding:2.5rem;background:var(--pale);border-radius:20px}
+.nivi-comfort .eyebrow{justify-content:flex-start}
+.nivi-privacy-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
+.nivi-policy-note{font-size:.9375rem;line-height:1.8;margin:1.5rem 0 0}
+.nivilog-page .text-link:hover{color:#0a5039;background:var(--pale)}
+.nivilog-page .nivi-faq a{ text-decoration:underline;text-underline-offset:4px }
+@media(max-width:60rem){.nivi-privacy-grid{grid-template-columns:1fr}.nivi-feature-detail{gap:2rem}.nivi-comfort{gap:1.5rem;padding:2rem}}
+@media(max-width:48rem){.nivi-feature-grid,.nivi-feature-detail,.nivi-comfort{grid-template-columns:1fr}.nivi-feature-detail{padding:2rem 0}.nivi-update-figure{max-width:440px;width:100%;margin:auto}.nivi-update-figure img{max-height:540px}.nivi-media-note{margin:-1rem 0 3rem}.nivi-comfort{padding:1.5rem}.nivi-hero .hero-copy{text-align:left}}
+@media(max-width:30rem){.nivi-site .header{flex-wrap:wrap;gap:.75rem;padding:1rem 0}.nivi-site .header nav{width:100%;justify-content:space-between;gap:1rem}.nivi-page-tools{gap:.75rem}.nivi-language a{padding:.5rem .8rem}.nivi-feature-detail .eyebrow{justify-content:flex-start}.nivi-feature-card{padding:1.25rem}}

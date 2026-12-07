@@ -1,6 +1,6 @@
 # NiviLog Privacy Policy
 
-Version 2026-12-06.1 · Updated December 6, 2026
+Version 2026-12-06.2 · Updated December 6, 2026
 
 This version applies when you accept it in NiviLog.
 
@@ -88,7 +88,9 @@ Local journals, Google account caches, nutrition goals, personal food libraries 
 
 The app requests platform protections against backup and background exposure. These depend on the device and operating system. Decrypted information can remain in the running app's memory. Encryption cannot protect a readable export, a shared Sheet, all screenshots, or a compromised device, and no system guarantees complete security.
 
-Local records remain until you remove them. Editing or deleting a synced entry can retain earlier revisions in the local account history and in the Sheet. Removing an entry from the visible journal is therefore not complete historical erasure. **Erase all local data** removes this installation's owned journal files, account caches, goals, personal food libraries, privacy/acceptance history, age confirmation and encryption key. Appearance preferences remain. Destroying the key or losing secure storage can make unsynced records unrecoverable; Hoplontec cannot recover the key for you.
+Local records remain until you remove them, subject to the optional offline-history setting below. Editing or deleting a synced entry can retain earlier revisions in the local account history and in the Sheet. Removing an entry from the visible journal is therefore not complete historical erasure. **Erase all local data** removes this installation's owned journal files, account caches, goals, personal food libraries, privacy/acceptance history, age confirmation and encryption key. Appearance preferences remain. Destroying the key or losing secure storage can make unsynced records unrecoverable; Hoplontec cannot recover the key for you.
+
+**Optional 90-day offline history.** All history is kept locally by default. For each Google-connected account on this device, you can choose to keep only the most recent 90 calendar days of journal contents offline. After successful synchronization verifies the cloud copy, older conflict-free contents may be removed from local storage; a small encrypted index of revision identifiers, dates, ancestry and content fingerprints remains to protect synchronization. Older entries remain in your Google Sheets and require internet access to view; browsing them temporarily processes the requested contents in app memory. Unsynced changes, drafts, unresolved conflicts, Apple Health context, personal foods, recipes and goals are not removed by this setting. Device-only journals keep all history. Choosing All history and completing a sync restores archived contents locally. Local exports do not retrieve archived contents automatically; restore All history first to include those entries in an export. Keep your Google spreadsheet accessible: contents that no longer exist locally cannot be restored from the sync index alone.
 
 Local erasure does not delete Google files, revoke Google access, remove copies on other devices, or recall exports. Delete cloud copies in Google Drive, review shared copies and Google account access, and erase other installations separately. Reconnecting to a retained Sheet can download its records again. Provider backups, trash and revision retention remain subject to that provider's controls.
 

@@ -8,7 +8,7 @@ import shutil
 site = Path(sys.argv[1])
 # This script is called by both Pages workflows after collecting public files.
 source_root = Path(__file__).resolve().parent.parent
-for filename in ('nivilog-updates.json', 'robots.txt', 'sitemap.xml', 'nivilog.html', 'nivilog-privacy.html', 'nivilog-terms.html', 'nivilog-privacy-es.html', 'nivilog-terms-es.html', 'nivilog-feedback.html', 'nivilog-feedback-es.html', 'nivilog-feedback-thanks.html', 'nivilog-feedback-thanks-es.html', 'feedback.css', 'feedback.js'):
+for filename in ('nivilog-updates.json', 'robots.txt', 'sitemap.xml', 'nivilog.html', 'nivilog-es.html', 'nivilog-privacy.html', 'nivilog-terms.html', 'nivilog-privacy-es.html', 'nivilog-terms-es.html', 'nivilog-feedback.html', 'nivilog-feedback-es.html', 'nivilog-feedback-thanks.html', 'nivilog-feedback-thanks-es.html', 'feedback.css', 'feedback.js'):
     shutil.copyfile(source_root / filename, site / filename)
 version = hashlib.sha256((site / 'styles.css').read_bytes()).hexdigest()[:12]
 for page in site.glob('*.html'):

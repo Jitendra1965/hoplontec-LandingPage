@@ -1,6 +1,6 @@
 # Hoplontec Inc.
 
-A responsive, build-free landing page for Hoplontec Inc. and its Armur brand. Ivory and bottle green, with system fonts and no external dependencies or tracking.
+A responsive, static website for Hoplontec Inc. and its brands. Ivory and bottle green, with system fonts. Some existing marketing pages include Google Analytics; the NiviLog feedback and legal pages do not. The Spanish product page adds no analytics.
 
 ## Preview
 
@@ -35,13 +35,21 @@ After deployment, the owner should verify the `hoplontec.io` Domain property in 
 
 ## NiviLog
 
-`nivilog.html` is the dedicated product page linked from its card in `brands.html`. It is included in the sitemap and copied by the shared packaging script. Copy and artwork are based on the local NiviLog project's README and development previews, reviewed November 24, 2026. The owner confirmed that release is coming soon; the app is presented for adults 18+, with no unverified store links, release date, price, or medical benefit claims. Confirm public-release status and contact details before adding install badges.
+`nivilog.html` and `nivilog-es.html` are the English and Spanish product pages, with reciprocal language links, canonical/hreflang metadata and sitemap entries. Both are copied by `scripts/version-assets.py`; no build framework is required.
 
-NiviLog’s expanded product page uses optimized meal-entry and feeling-overview development screenshots, a three-screen walkthrough, and accessible native FAQ disclosures. Source screenshots are in the local NiviLog project’s `docs/previews`; captions identify them as development examples.
+The December 6, 2026 refresh was checked against the app source. It covers regional offline food catalogs (US, UK, Australia, India, Spain and Colombia), separate food-search/barcode/photo actions, nutrition-label capture and personal foods, detailed nutrient coverage and reference targets, 7/30/90-day nutrition averages, optional Apple Health charts, and optional 90-day offline history for Google-connected journals. Missing nutrient values are not described as zero; Health snapshots are not full-day totals or live monitoring. Imported Health data stays encrypted locally and is excluded from Google Sheets and general journal exports.
+
+**Release status:** Apple's public lookup showed version 1.0.1 on December 6, while the local app was 1.0.2+6. The new feature section is therefore explicitly marked **Next update / Próxima actualización**, and the FAQ explains that the installed app may not have those features yet. Remove this qualifier only after checking the public release. The existing verified App Store link is retained; no Google Play listing or release date is invented. The app is free for adults 18+, with optional developer contributions and no subscription or paid feature tier.
+
+The hero uses the owner's November 25 iPhone screenshots, labeled as English screens. `assets/nivilog-latest/` contains original, unmodified PNG previews from the app's `docs/previews/nutrient-summary-color-{en,es}.png` and `apple-health-trends-{en,es}.png`. These use synthetic records and are labeled as next-update sample data. No personal journal or real Health records are published. Select a preview to view the full-size image.
+
+The original demo and explainer remain side by side on desktops (at least 64rem wide), stacked on smaller screens, with native video controls, English captions and transcripts, and no autoplay. Spanish visitors are explicitly told that the audio and transcripts are in English; transcript blocks carry `lang="en"`. The videos show an earlier version and link to the in-app Quick guide for current instructions.
+
+December 6 validation: both languages checked in Chrome at 320, 390, 768, 1024 and 1440px, plus 200% text at phone width. No horizontal overflow; four automated WCAG A/AA scans reported no violations. Local link/anchor checks, caption availability, both video playback paths and mutual playback pausing passed. Existing update-policy and feedback checks passed. All four published legal Markdown files matched the app's rendered legal previews byte for byte. Automated checks did not submit feedback or send analytics.
 
 ## NiviLog legal pages
 
-The English and Spanish NiviLog legal pages mirror the app sources, privacy version 2026-11-25.5 and terms version 2026-11-25.2. They keep pre-release status and use the public contact form for privacy enquiries. Downloadable rendered Markdown copies are in assets/legal. Keep these copies synchronized using scripts/sync-nivilog-legal.py.
+The English and Spanish legal pages mirror app privacy version **2026-12-06.2** and terms version **2026-11-25.2**, including regional catalog downloads, device-only Apple Health context and optional 90-day offline history. The applicability notice matches the app: this version applies when accepted in NiviLog. Downloadable rendered Markdown copies are in `assets/legal`. Keep these copies synchronized using `scripts/sync-nivilog-legal.py`; no analytics are added to legal pages.
 
 ## NiviLog feedback (English and Spanish)
 
@@ -53,11 +61,11 @@ Run `python3 scripts/test_feedback.py`, `node scripts/test-feedback.cjs`, and th
 
 Hoplontec should restrict inbox access and remove product-feedback messages within 180 days, including controlled copies/exports. FormSubmit documents a 30-day archive; email retention is managed by the inbox owner. Ratings are responses, not verified unique customers. This email flow does not automatically produce the standalone receiver’s satisfaction reports. See https://formsubmit.co/documentation and https://formsubmit.co/privacy.pdf for provider behavior.
 
-**Legal synchronization:** `python3 scripts/sync-nivilog-legal.py /absolute/path/to/NiviLog/assets/legal` renders the current app sources in both languages, using the public contact form as the privacy contact. Update the version constants in that script when app legal versions change. This change uses privacy 2026-11-25.5 and terms 2026-11-25.2, retains pre-release status and adds no analytics to these legal pages. Do not publish personal data, inbox contents, confirmation emails or API keys in this public repository.
+**Legal synchronization:** `python3 scripts/sync-nivilog-legal.py /absolute/path/to/NiviLog/assets/legal` renders the current app sources in both languages, using the public contact form as the privacy contact. Update the version constants in that script when app legal versions change. Current versions and applicability are documented above; the generated pages add no analytics. Do not publish personal data, inbox contents, confirmation emails or API keys in this public repository.
 
 The confirmed opaque FormSubmit handle is now configured for both NiviLog feedback languages and the existing contact/careers forms. Current form templates and deployment artifacts use that handle instead of the receiving inbox address. No live test email was sent by automated validation.
 
-The NiviLog page now uses seven owner-supplied iPhone screenshots (IMG_9249–IMG_9255, November 25, 2026), stored as optimized WebP assets with the `20261125` suffix. The full screenshot content is preserved; walkthrough images link to larger copies. Older development previews remain in assets but are no longer displayed on the page.
+The owner-supplied iPhone screenshots (IMG_9249–IMG_9255, November 25, 2026) remain in assets as WebP files with the `20261125` suffix. The current hero uses two of these; the newest feature previews are documented above.
 
 ## NiviLog video demo
 
