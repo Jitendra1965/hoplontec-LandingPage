@@ -1,0 +1,24 @@
+NiviLog — producción de vídeos en español, 9 de diciembre de 2026
+
+Diseño, marca e interfaz: NiviLog / Hoplontec Inc.
+Grabación de la app en español, en un simulador aislado. Las entradas del diario,
+el perfil y los objetivos son ficticios. No se usaron datos personales de salud.
+Los vídeos presentan un avance de la versión 1.0.3.
+
+Voz: Kokoro-82M v1.0, ef_dora, voz femenina sintética en español.
+Generación local a velocidad 0.98. No se clonó la voz de una persona.
+Modelo y descripción de voces (licencia Apache 2.0):
+https://huggingface.co/hexgrad/Kokoro-82M
+https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md
+Modelo ONNX y voces:
+https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
+Herramienta kokoro-onnx 0.6.1 (licencia MIT):
+https://github.com/thewh1teagle/kokoro-onnx
+Las copias de las licencias están en la carpeta licenses de estos recursos.
+Los MP4 contienen narración renderizada; no incluyen el modelo ni su software.
+
+Música: instrumental original sintetizado para NiviLog, reutilizado de la
+edición en inglés. Tipografía: Arial del sistema, sin archivos de fuentes.
+Edición y codificación: FFmpeg mediante imageio-ffmpeg.
+Subtítulos, capítulos y transcripción en español. Consulte verification-es.json
+para las duraciones, dimensiones, formatos y hashes de los vídeos finales.

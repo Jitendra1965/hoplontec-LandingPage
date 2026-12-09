@@ -1,0 +1,50 @@
+NiviLog — Guía · Avance de la versión 1.0.3
+Narración en español · Diario ficticio · Para personas de 18 años o más
+
+00:00:00  BIENVENIDA · AVANCE DE LA VERSIÓN 1.0.3
+Te damos la bienvenida a NiviLog, tu diario privado de comidas y bienestar. Esta guía presenta un avance de la versión uno punto cero punto tres.
+
+00:00:09  01 / REGISTRA UNA COMIDA
+En Mi diario, pulsa Añadir una entrada y describe tu comida. Incluye las cantidades cuando puedas. También puedes buscar alimentos, escanear un código de barras o usar una foto para recibir sugerencias.
+
+00:00:22  02 / REVISA TU COMIDA
+Pulsa Revisar y guardar mi comida. Comprueba los alimentos sugeridos y las porciones. Corrige lo que haga falta antes de guardar. Las estimaciones nutricionales dependen de lo que registres.
+
+00:00:34  03 / PERSONALIZA TUS OBJETIVOS
+En Ajustes, abre Objetivos nutricionales y después Objetivos iniciales sugeridos. Indica tu edad y la categoría de referencia de las tablas. La altura, el peso y la actividad son opcionales.
+
+00:00:46  04 / REVISA LAS SUGERENCIAS
+Esos datos adicionales permiten estimar las calorías necesarias para mantener tu peso. Revisa y modifica los objetivos sugeridos según tu plan. Son puntos de partida, no una prescripción médica.
+
+00:00:59  05 / MI DÍA
+En Mi día, una barra llena representa el objetivo o límite diario. Despliega los grupos para ver vitaminas, minerales, grasas y aminoácidos. La app señala los datos que faltan. Los límites máximos no son metas que debas alcanzar.
+
+00:01:14  06 / RECORDATORIOS DE COMIDAS
+En Registros e informes, abre Recordatorios. El desayuno, el almuerzo y la cena tienen un interruptor y un horario propios. Los recordatorios empiezan desactivados. Tú eliges cuáles activar.
+
+00:01:27  07 / AGUA Y BIENESTAR
+También puedes elegir recordatorios de agua y bienestar, y una invitación para volver tras una semana sin abrir la app. Guarda tus preferencias y permite las notificaciones. Su entrega depende de los ajustes del dispositivo.
+
+00:01:41  08 / CÓMO ME SIENTO
+Para registrar tu bienestar, elige Cómo me siento. Indica las valoraciones o los síntomas que te interesen y guarda la entrada. El contexto opcional de Salud de Apple queda cifrado en tu dispositivo y fuera de Hojas de cálculo de Google.
+
+00:01:56  09 / PATRONES
+En Patrones, explora siete, treinta o noventa días de bienestar. El calendario compacto te ayuda a mirar atrás. Los días sin registros quedan en blanco.
+
+00:02:06  10 / NUTRICIÓN A LO LARGO DEL TIEMPO
+Cambia a Nutrición para comparar las cantidades diarias, una media móvil y tu objetivo actual. Los patrones describen tus registros. No demuestran causas ni diagnostican enfermedades.
+
+00:02:17  11 / REVISA UN INFORME
+Para preparar un informe, abre Compartir un informe de bienestar en Ajustes. Elige siete, treinta o noventa días y revisa la fecha final. La opción inicial es de treinta días.
+
+00:02:29  12 / PROMEDIOS Y DATOS DISPONIBLES
+El informe compara los promedios de nutrición registrada con tus objetivos actuales e indica la cobertura de los datos. Los promedios excluyen los días sin datos o con datos incompletos. Los resúmenes de bienestar y el registro cronológico de comidas añaden contexto.
+
+00:02:46  13 / CONTEXTO DE SALUD OPCIONAL
+En dispositivos Apple compatibles, puedes incluir las lecturas guardadas de Salud de Apple. Esta opción empieza desactivada en cada informe. Revisa el PDF y elige a quién enviarlo con las opciones para compartir de tu dispositivo. No se envía nada automáticamente.
+
+00:03:03  14 / TUS REGISTROS, JUNTOS
+El PDF incluye un índice con enlaces y termina con tus entradas de comidas y las porciones confirmadas. Úsalo para conversar con tu profesional sanitario, no como diagnóstico.
+
+00:03:14  UN PRODUCTO DE HOPLONTEC INC
+NiviLog es gratis y está disponible en inglés y español. Empieza por una comida y un registro de cómo te sientes. Un producto de Hoplontec.

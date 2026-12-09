@@ -1,0 +1,36 @@
+[
+  {
+    "file": "nivilog-demo-es.mp4",
+    "duration_seconds": 60.3,
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "fps": 30,
+    "video": "H.264 High/yuv420p",
+    "audio": "AAC stereo 48 kHz",
+    "fast_start": true,
+    "bytes": 4297934,
+    "sha256": "04df3e4a49a4e1987ee5be4100a393fe3844abb609e4517f1fd7b2f7d2d39d1d",
+    "voice": "Kokoro v1.0 ef_dora",
+    "language": "es-ES",
+    "full_decode": "passed"
+  },
+  {
+    "file": "nivilog-demo-es-portrait.mp4",
+    "duration_seconds": 60.3,
+    "dimensions": [
+      720,
+      1560
+    ],
+    "fps": 30,
+    "video": "H.264 High/yuv420p",
+    "audio": "AAC stereo 48 kHz",
+    "fast_start": true,
+    "bytes": 4250718,
+    "sha256": "5166efb853bf80f6b6456fd8345790d70ce5ca26448b9056aa9d90410f2bd3a1",
+    "voice": "Kokoro v1.0 ef_dora",
+    "language": "es-ES",
+    "full_decode": "passed"
+  }
+]

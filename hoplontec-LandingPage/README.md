@@ -43,7 +43,7 @@ The December 9, 2026 refresh adds a versioned guide to configurable meal/water/f
 
 The existing screenshot assets use sample data or the owner's previously supplied app images. Older nutrient/Health screenshots are labelled as examples or earlier views, not newly captured 1.0.3 screens. The new feature cards use decorative SVG icons, not fabricated app screens, medical readings or provider endorsements. No personal journal/Health data is added to the website.
 
-The original demo and explainer remain side by side on desktops (at least 64rem wide), stacked on smaller screens, with native video controls, English captions and transcripts, and no autoplay. Spanish visitors are explicitly told that the audio and transcripts are in English; transcript blocks carry `lang="en"`. The December 9 video refresh shows current app screens with fictional data and a visible 1.0.3 preview label; stores may still offer an earlier build.
+The original demo and explainer remain side by side on desktops (at least 64rem wide), stacked on smaller screens, with native video controls, English captions and transcripts, and no autoplay. The English page uses English videos; the Spanish page uses Spanish female narration, app footage, captions, chapters and transcripts. Transcript blocks declare their own language. The December 9 video refresh shows current app screens with fictional data and a visible 1.0.3 preview label; stores may still offer an earlier build.
 
 December 6 validation: both languages checked in Chrome at 320, 390, 768, 1024 and 1440px, plus 200% text at phone width. No horizontal overflow; four automated WCAG A/AA scans reported no violations. Local link/anchor checks, caption availability, both video playback paths and mutual playback pausing passed. Existing update-policy and feedback checks passed. All four published legal Markdown files matched the app's rendered legal previews byte for byte. Automated checks did not submit feedback or send analytics.
 
@@ -77,7 +77,7 @@ The December 9, 2026 refresh provides the 57-second video tour in `assets/nivilo
 The product page also includes the 3 minute 5 second guide at `#explainer`.
 Its landscape/mobile MP4s, posters, English captions, chapter track, transcript,
 and production credits are in `assets/nivilog-explainer/`. The updated 57-second
-demo appears at `#demo`. Both use the same female English synthetic narrator.
+demo appears at `#demo`. Both English editions use the same female English synthetic narrator; the Spanish page uses the Spanish editions described below.
 Native controls, `preload="none"`, and no autoplay keep playback user initiated.
 The shared `assets/nivilog-demo/player.js` selects the portrait edit once on mobile
 and pauses the other video when playback starts. Without JavaScript, landscape
@@ -107,7 +107,7 @@ Report sharing is user initiated; Health inclusion starts off for every report.
 
 Landscape (1920 × 1080) and portrait (720 × 1560) MP4s use H.264/AAC, fast start,
 30 fps, no autoplay, native controls, timed English captions and chapter tracks.
-Both language pages have updated transcripts and explicit English-audio labels.
+The English page has matching English transcripts; the Spanish page now uses the Spanish editions below.
 Asset URLs use `?v=20261209-1` to refresh cached videos, posters and tracks.
 Production licenses remain beside the assets; `verification.json` records the
 output hashes, dimensions and full-decode results.
@@ -125,3 +125,27 @@ in both aspect ratios. Local speech recognition recovered the intended script
 claimed. Browser checks cover both language pages at 320–1440px, native playback
 and seeking in both formats, captions/chapters, mutual pausing, and local links.
 Existing update-policy and feedback checks passed.
+
+### Spanish video editions
+
+The Spanish product page uses a 1:00 demo and a 3:24 explainer, each with Spanish
+app screens, Spanish editorial copy and female Spanish narration (Kokoro v1.0
+`ef_dora`). Both contain fictional sample data and retain the 1.0.3 preview label.
+The English page and its video files are unchanged.
+
+Spanish assets sit alongside the English assets using distinct `-es` filenames.
+Each video has landscape/portrait MP4s, matching posters, Spanish WebVTT captions
+and chapters, a Spanish transcript, credits and `verification-es.json`. Audio
+tracks are tagged `spa`. Spanish page URLs use `?v=20261209-es-1`. The existing
+responsive player, no-autoplay behavior and mutual pausing apply to both locales.
+Regeneration uses `--language es` in the capture and narration tools; see the
+app repository's `docs/website-demo.md`.
+
+Spanish-edition validation: the real Spanish simulator walkthrough and Dart
+analysis passed. All four Spanish MP4s passed full decoding and independent
+codec, dimensions, duration, audio language, fast-start, headroom and hash checks.
+All scenes were reviewed in both aspect ratios. Local Spanish speech recognition
+checked narration content; no human listening review is claimed. Both language
+pages passed 320–1440px layout checks. Spanish desktop/mobile playback, seeking,
+caption language, chapters and mutual pausing passed, as did English mobile
+playback and unchanged-English-asset hash checks. Existing website checks passed.

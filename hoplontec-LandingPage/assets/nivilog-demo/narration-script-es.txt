@@ -1,0 +1,29 @@
+NiviLog — Demostración · Avance de la versión 1.0.3
+Narración en español · Diario ficticio · Para personas de 18 años o más
+
+00:00:00  TU DIARIO PERSONAL
+Conoce NiviLog, tu diario privado de comidas y bienestar. Descubre sus novedades.
+
+00:00:05  REGISTRA TUS COMIDAS
+Describe tu comida y revisa los alimentos y las porciones antes de guardar.
+
+00:00:11  OBJETIVOS PERSONALIZADOS
+Elige objetivos nutricionales sugeridos según tu perfil. Puedes revisar y cambiar cada valor.
+
+00:00:17  NUTRICIÓN Y OBJETIVOS DIARIOS
+Compara la nutrición registrada con tus objetivos. La app distingue las metas, los límites y los datos que faltan.
+
+00:00:25  RECORDATORIOS AMABLES
+Elige recordatorios para tus comidas, el agua y cómo te sientes, a las horas que te convengan.
+
+00:00:31  MIRA CÓMO CAMBIAS
+Repasa cómo te has sentido y las tendencias de tu nutrición durante siete, treinta o noventa días.
+
+00:00:38  COMPARTE UN INFORME DE BIENESTAR
+Revisa un informe con promedios de nutrición, objetivos, bienestar y comidas. Después, decide si quieres compartirlo con tu profesional sanitario.
+
+00:00:48  TÚ DECIDES QUÉ COMPARTIR
+Incluir las lecturas guardadas de Salud de Apple es opcional en cada informe. Tú decides qué compartir.
+
+00:00:55  UN PRODUCTO DE HOPLONTEC INC
+NiviLog. Gratis para personas adultas. Un producto de Hoplontec.
