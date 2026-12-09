@@ -1,0 +1,32 @@
+{
+  "outputs": [
+    {
+      "file": "armur-explainer-en-landscape.mp4",
+      "duration": 254.76666666666665,
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 30,
+      "full_decode": "passed",
+      "bytes": 10600714,
+      "sha256": "20efbc38adb575c1995e3f5a5de0f2b2701c2a292dfcaf9b73cb435a341887df"
+    },
+    {
+      "file": "armur-explainer-en-portrait.mp4",
+      "duration": 254.76666666666665,
+      "size": [
+        720,
+        1560
+      ],
+      "fps": 30,
+      "full_decode": "passed",
+      "bytes": 10146607,
+      "sha256": "8782ecc18ca9ba8eada619f68cbd1da9a5dd7257162228cacd9de56f86ed4745"
+    }
+  ],
+  "voice": "bm_george",
+  "source": "Offline captures of production Flutter widgets; not physical-device recordings",
+  "account_data": "All fictional",
+  "production_writes": 0
+}

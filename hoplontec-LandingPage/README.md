@@ -33,6 +33,30 @@ All pages have unique titles, descriptions, and HTTPS canonical URLs. The homepa
 
 After deployment, the owner should verify the `hoplontec.io` Domain property in Google Search Console using its supplied DNS TXT record, submit `https://hoplontec.io/sitemap.xml`, and inspect the homepage and brands page with URL Inspection. No verification code has been invented or added. Google Analytics is separate from Search Console; indexing and rankings are not guaranteed. Review Page indexing and Core Web Vitals reports when data becomes available.
 
+## Armur explainer
+
+The homepage includes the Armur guided tour at `#armur-demo`, linked from the
+hero and the Armur card on Our Brands. The 4 minute 15 second English explainer
+uses actual Armur screens (version 1.0.13+26), fictional sample records, British
+male synthetic narration and on-screen captions. It is a narrated screen-based
+tour, not a live-device recording; the page explains that installed versions
+may differ.
+
+Assets are in `assets/armur-explainer/`: landscape and portrait H.264/AAC MP4s,
+posters, English captions, chapters, transcript, production notes and checksums.
+The player selects the portrait edit once on initial phone load (640px or less),
+without restarting on resize. Native controls, `playsinline`, `preload="none"`
+and no autoplay preserve visitor control. Without JavaScript, the landscape
+video still works. Captions are already visible in the video, so the optional
+caption track is not enabled by default to avoid duplicated text. The complete
+transcript is also available in an expandable section and a text download.
+
+The existing GitHub Pages workflow publishes these assets. No external video
+service, new analytics, subscription changes or production account data are
+introduced. Production scripts are in the Armorie repository
+(`Frontend/test/armur_explainer_capture_test.dart` and
+`tools/build_armur_explainer.py`).
+
 ## NiviLog
 
 `nivilog.html` and `nivilog-es.html` are the English and Spanish product pages, with reciprocal language links, canonical/hreflang metadata and sitemap entries. Both are copied by `scripts/version-assets.py`; no build framework is required.

@@ -176,6 +176,28 @@ h1 em,.page-intro h1 em{letter-spacing:inherit}
 }
 @media(max-width:48rem){.nivi-video-grid{margin-bottom:3rem}}
 
+/* Armur explainer: native playback, readable transcript and mobile portrait edit. */
+.home-video-link{display:block;width:fit-content;margin-top:1rem}
+.armur-explainer{background:#082f23;color:#f3f0e5;border:1px solid #c4a463;border-radius:24px;padding:clamp(1.25rem,4vw,3rem);margin-bottom:4rem;scroll-margin-top:2rem}
+.armur-explainer .eyebrow{color:#c4a463;margin-bottom:1rem}
+.armur-explainer h2{font-family:var(--serif);font-size:clamp(1.75rem,4vw,3rem);line-height:1.2;font-weight:400;letter-spacing:-.025em;margin:0 0 1.25rem}
+.armur-video-intro{max-width:70ch;line-height:1.8;color:#c3c9ba;margin:0 0 2rem}
+.armur-video-figure{margin:0}
+.armur-video-figure video{display:block;width:100%;height:auto;margin-inline:auto;border:1px solid #c4a463;border-radius:12px;background:#111b18}
+.armur-video-figure video.armur-video-portrait{max-width:360px}
+.armur-video-figure figcaption{font-size:.875rem;line-height:1.7;color:#c3c9ba;margin-top:1rem;max-width:85ch}
+.armur-video-transcript{margin-top:1rem;border-block:1px solid #52715e}
+.armur-video-transcript summary{cursor:pointer;min-height:48px;padding:1rem 0;line-height:1.6;font-weight:600;color:#c4a463}
+.armur-video-transcript p{max-width:75ch;font-size:1rem;line-height:1.8;color:#f3f0e5}
+.armur-video-transcript a{text-decoration:underline;text-underline-offset:.2em}
+.armur-explainer a:focus-visible,.armur-video-transcript summary:focus-visible,.armur-video-figure video:focus-visible{outline:3px solid #c4a463;outline-offset:5px;border-radius:6px}
+.armur-video-actions{display:flex;flex-wrap:wrap;align-items:center;gap:1.25rem;margin-top:1.5rem}
+.armur-video-actions .button{background:#c4a463;color:#082f23}
+.armur-video-actions .button:hover{background:#ddc181}
+.armur-video-actions .store-badges{margin:0;gap:1rem}
+.brand-card-copy .armur-brand-video-link{margin:1rem 0 0}
+@media(max-width:40rem){.armur-explainer{margin-bottom:3rem;border-radius:18px}.armur-video-intro{margin-bottom:1.5rem}}
+
 /* NiviLog bilingual feature overview. Keep layout changes scoped to its pages. */
 .nivi-page-tools{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding-top:1.5rem}
 .nivi-page-tools .product-breadcrumb{padding-top:0}
