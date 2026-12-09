@@ -212,3 +212,17 @@ h1 em,.page-intro h1 em{letter-spacing:inherit}
 @media(max-width:60rem){.nivi-privacy-grid{grid-template-columns:1fr}.nivi-feature-detail{gap:2rem}.nivi-comfort{gap:1.5rem;padding:2rem}}
 @media(max-width:48rem){.nivi-feature-grid,.nivi-feature-detail,.nivi-comfort{grid-template-columns:1fr}.nivi-feature-detail{padding:2rem 0}.nivi-update-figure{max-width:440px;width:100%;margin:auto}.nivi-update-figure img{max-height:540px}.nivi-media-note{margin:-1rem 0 3rem}.nivi-comfort{padding:1.5rem}.nivi-hero .hero-copy{text-align:left}}
 @media(max-width:30rem){.nivi-site .header{flex-wrap:wrap;gap:.75rem;padding:1rem 0}.nivi-site .header nav{width:100%;justify-content:space-between;gap:1rem}.nivi-page-tools{gap:.75rem}.nivi-language a{padding:.5rem .8rem}.nivi-feature-detail .eyebrow{justify-content:flex-start}.nivi-feature-card{padding:1.25rem}}
+
+/* Versioned feature guide: readable cards with wrapping content and no charts
+   that could be mistaken for an individual user's nutrition or Health data. */
+.nivi-release-note{padding:1rem 1.25rem;margin:0 0 1.75rem;border-left:3px solid var(--nivi-teal);background:var(--pale);border-radius:0 12px 12px 0;color:var(--green);font-size:.9375rem;line-height:1.75}
+.nivi-routine-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
+.nivi-routine-card{scroll-margin-top:2rem}
+.nivi-routine-icon{display:grid;place-items:center;width:52px;height:52px;background:#d0e5d6;border-radius:16px;color:#086b63;margin-bottom:1.25rem}
+.nivi-routine-card ul{padding-left:1.25rem;margin:0 0 1.25rem;color:var(--muted);line-height:1.75}
+.nivi-routine-card li{margin-bottom:.65rem;padding-left:.2rem}
+.nivi-routine-card .nivi-small{border-top:1px solid #bfd2c2;padding-top:1rem}
+.nivi-routine-more,.nivi-routine-path{line-height:1.8;color:var(--muted);max-width:72rem;margin:1.5rem 0 0}
+.nivi-routine-path{font-size:.9375rem;margin-top:.75rem}
+@media(max-width:64rem){.nivi-routine-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.nivi-routine-card#reports{grid-column:1/-1}}
+@media(max-width:48rem){.nivi-routine-grid{grid-template-columns:1fr}.nivi-routine-card#reports{grid-column:auto}}

@@ -9,8 +9,8 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parent.parent
-PRIVACY_VERSION = '2026-12-06.3'
-TERMS_VERSION = '2026-11-25.2'
+PRIVACY_VERSION = '2026-12-08.8'
+TERMS_VERSION = '2026-12-08.4'
 
 
 def inline(text):

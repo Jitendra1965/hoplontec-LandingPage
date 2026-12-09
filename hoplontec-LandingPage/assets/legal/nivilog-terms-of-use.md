@@ -1,6 +1,6 @@
 # NiviLog Terms of Use
 
-Version 2026-11-25.2 · Updated November 25, 2026
+Version 2026-12-08.4 · Updated December 8, 2026
 
 This version applies when you accept it in NiviLog.
 
@@ -18,11 +18,25 @@ NiviLog is a personal food and wellbeing journal. It helps you record food, port
 
 Food identification can be wrong. Nutritional composition varies with ingredients, preparation and portions, and estimates may omit information. Confirm suggested foods and portions before saving. Personal label foods use nutrition values and serving weights you enter; NiviLog does not independently verify them. Homemade recipes use saved ingredient references, amounts and servings; cooking losses and uneven serving sizes are not estimated. Food shortcuts retain the selected food reference and usual portion. Missing values remain unknown. Library edits or deletion do not recalculate earlier saved meals. An association between food and a symptom does not establish causation, identify an allergy or exclude a medical condition. Do not use the app as the sole basis for medication changes, treatment decisions or avoiding professional care. Seek qualified advice for health concerns and urgent help from local emergency services when needed.
 
+Suggested nutrition goals use the reference profile and values described in the app. They are starting references, not individualized medical prescriptions. Upper limits are not intake goals, and food-data gaps can prevent comparisons. Review any suggested or edited target for your needs.
+
 These limitations describe the app's intended use. They do not remove our obligations to provide the app with the care or quality required by law.
+
+## Optional Health context, reminders and reports
+
+**Apple Health context.** On supported Apple devices, you can separately enable read-only imports of available Health readings around a feeling entry. Saved context is a snapshot with measurement times and sources, not a new measurement or continuous monitoring. Readings may be old, incomplete or unavailable. Wrist temperature is distinct from body temperature, and activity or sleep windows may not represent a full day. Stopping imports does not remove saved context; use the removal controls when needed. These readings are excluded from Google Sheets and general journal exports.
+
+**Reminders.** Breakfast, lunch, dinner, water and feeling reminders have optional, editable schedules and require notification permission. Meal and water prompts keep their selected times; a saved feeling entry can skip that day's remaining feeling prompt. Schedules cover the window shown in Settings and are renewed when you open the app. Water prompts are not a daily fluid requirement and do not record consumption automatically. The separate Apple Health reminder option may check recent blood pressure, oxygen saturation and body temperature, including in the background, against the general adult references explained in the app. Those references are not a personal assessment. Notifications can be delayed, missed or prevented by permissions, device settings or data availability. A missing prompt does not indicate normal readings. Do not rely on reminders as medical alerts or emergency monitoring.
+
+You can also opt into a single return invitation after seven days without opening the app, scheduled for the next 10 AM in the time zone used when scheduling. Opening the app restarts the timer. It does not repeatedly remind you during the same absence and does not use journal or Health contents to personalize the message. Turn it off and save in Reminders at any time. Delivery depends on device permissions and settings.
+
+**Reports.** You can review and share a 7-, 30- or 90-day PDF summary of the active journal's locally available saved entries. Nutrient averages use the reported eligible-day counts, and missing or partial values limit interpretation. The report compares eligible-day averages with current numeric daily targets and separately labelled limits, not historical goals. Incompatible nutrient forms have no percentage. Profile age, height, weight and category are not included. Reports do not establish nutritional adequacy, deficiency, a diagnosis or a cause of symptoms. Optional Health inclusion starts off each time you open the report. If selected, it includes the latest saved reading per measure per check-in day, times, source display names, same-entry ratings and coverage; it does not retrieve a complete or current Apple Health record. A final chronological food-entry log includes original saved meal descriptions, dates, confirmed foods and portions and any foods excluded from nutrition estimates. Feeling and observation notes and account identifiers are excluded.
+
+Sharing creates a readable PDF outside the encrypted journal. Review its contents and choose its recipient or save location. Recipient apps and saved copies follow their own privacy practices; NiviLog cannot recall them. No report is sent automatically to Hoplontec or a healthcare provider, and sharing does not establish that a healthcare provider has received, reviewed or agreed to act on it.
 
 ## Privacy and permissions
 
-The separate [Privacy Policy](https://hoplontec.io/nivilog-privacy.html) explains processing, retention, recipients and your controls. Acknowledging that policy is separate from agreeing to these Terms and from consenting to health-data processing. The local journal requires explicit health-data consent. Google sync, pattern analysis and voice input require separate optional choices.
+The separate [Privacy Policy](https://hoplontec.io/nivilog-privacy.html) explains processing, retention, recipients and your controls. Acknowledging that policy is separate from agreeing to these Terms and from consenting to health-data processing. The local journal requires explicit health-data consent. Google sync, pattern analysis and voice input require separate optional choices. Health context imports, Health-based reminders, notification schedules and inclusion of Health readings in a PDF also have their own controls; accepting these Terms does not enable them.
 
 You may withdraw consent in Privacy & security. Journal withdrawal stops journal features; it does not automatically erase records or revoke Google permissions. You retain access to authenticated local export and erasure. We do not receive ownership of your records or permission to sell them, advertise using them or train hosted AI models on them through these Terms.
 
@@ -31,6 +45,8 @@ You may withdraw consent in Privacy & security. Journal withdrawal stops journal
 You are responsible for using a device you are authorized to access and protecting its credentials. NiviLog uses device authentication, not a separate online NiviLog account. Another person with an enrolled biometric or the device passcode may be able to unlock the journal. Do not rely on the app to distinguish people sharing device credentials.
 
 Local private files are encrypted. Losing the key, uninstalling the app, removing a required passcode or losing secure storage can make local records inaccessible. Hoplontec cannot recover your local encryption key. Google sync is not a guaranteed backup, and this version has no encrypted backup/import or recovery-key service.
+
+If you choose the optional 90-day offline history for a connected Google journal, older verified-synced entry contents may leave this device while remaining in your Google Sheets. Restore All history and complete synchronization before exporting archived entries. Imported Health context is retained separately on this device and cannot be restored from Sheets.
 
 Exports and Google Sheets are readable outside NiviLog's local encryption. Choose their recipients and storage carefully. Editing or deleting a synced entry can leave earlier revisions in the local history and the Sheet. Erasing local data does not erase Google files, other devices or exported copies. Use each provider's deletion and sharing controls for those copies. Further details are in the Privacy Policy.
 
