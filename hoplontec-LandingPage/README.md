@@ -43,7 +43,7 @@ The December 9, 2026 refresh adds a versioned guide to configurable meal/water/f
 
 The existing screenshot assets use sample data or the owner's previously supplied app images. Older nutrient/Health screenshots are labelled as examples or earlier views, not newly captured 1.0.3 screens. The new feature cards use decorative SVG icons, not fabricated app screens, medical readings or provider endorsements. No personal journal/Health data is added to the website.
 
-The original demo and explainer remain side by side on desktops (at least 64rem wide), stacked on smaller screens, with native video controls, English captions and transcripts, and no autoplay. Spanish visitors are explicitly told that the audio and transcripts are in English; transcript blocks carry `lang="en"`. The videos show an earlier version and link to the in-app Quick guide for current instructions.
+The original demo and explainer remain side by side on desktops (at least 64rem wide), stacked on smaller screens, with native video controls, English captions and transcripts, and no autoplay. Spanish visitors are explicitly told that the audio and transcripts are in English; transcript blocks carry `lang="en"`. The December 9 video refresh shows current app screens with fictional data and a visible 1.0.3 preview label; stores may still offer an earlier build.
 
 December 6 validation: both languages checked in Chrome at 320, 390, 768, 1024 and 1440px, plus 200% text at phone width. No horizontal overflow; four automated WCAG A/AA scans reported no violations. Local link/anchor checks, caption availability, both video playback paths and mutual playback pausing passed. Existing update-policy and feedback checks passed. All four published legal Markdown files matched the app's rendered legal previews byte for byte. Automated checks did not submit feedback or send analytics.
 
@@ -69,15 +69,15 @@ The owner-supplied iPhone screenshots (IMG_9249–IMG_9255, November 25, 2026) r
 
 ## NiviLog video demo
 
-The owner-supplied NiviLog-Website-Demo.zip provides the video tour in `assets/nivilog-demo/`, with landscape/portrait MP4s, posters, English captions, transcript, and production credits/licenses. The page selects the portrait edit on initial mobile load, never autoplays, and uses `preload="none"`. All assets are included by the existing assets-copy deployment step.
+The December 9, 2026 refresh provides the 57-second video tour in `assets/nivilog-demo/`, with landscape/portrait MP4s, posters, English captions, transcript, and production credits/licenses. The page selects the portrait edit on initial mobile load, never autoplays, and uses `preload="none"`. All assets are included by the existing assets-copy deployment step.
 
 
 ## NiviLog explainer
 
-The product page also includes the 1 minute 47 second guide at `#explainer`.
+The product page also includes the 3 minute 5 second guide at `#explainer`.
 Its landscape/mobile MP4s, posters, English captions, chapter track, transcript,
-and production credits are in `assets/nivilog-explainer/`. The original 41-second
-demo remains at `#demo`. Both use the same female English synthetic narrator.
+and production credits are in `assets/nivilog-explainer/`. The updated 57-second
+demo appears at `#demo`. Both use the same female English synthetic narrator.
 Native controls, `preload="none"`, and no autoplay keep playback user initiated.
 The shared `assets/nivilog-demo/player.js` selects the portrait edit once on mobile
 and pauses the other video when playback starts. Without JavaScript, landscape
@@ -91,3 +91,37 @@ The demo and explainer share a two-column layout from 64rem (1024 CSS pixels),
 with aligned player rows. They stack below that width. Each keeps its own native
 controls, captions and transcript; opening a transcript does not shift the other
 player. Portrait source selection on initial phone load is unchanged.
+
+### December 9 video refresh
+
+Both edits retain the original Kokoro v1.0 `af_heart` American English female
+voice, speed 0.98, brand pronunciations, instrumental bed, and NiviLog palette.
+They show fresh simulator recordings with fictional journal entries and an
+illustrative adult reference profile. No personal journal or Health data is used.
+
+The demo introduces editable profile-based goals, daily goal bars, meal/water/
+feeling reminders, patterns, and shareable wellbeing reports. The explainer also
+shows where to find each feature, the optional calorie estimate, data-coverage
+limits, optional saved Apple Health inclusion, and the food-entry appendix.
+Report sharing is user initiated; Health inclusion starts off for every report.
+
+Landscape (1920 × 1080) and portrait (720 × 1560) MP4s use H.264/AAC, fast start,
+30 fps, no autoplay, native controls, timed English captions and chapter tracks.
+Both language pages have updated transcripts and explicit English-audio labels.
+Asset URLs use `?v=20261209-1` to refresh cached videos, posters and tracks.
+Production licenses remain beside the assets; `verification.json` records the
+output hashes, dimensions and full-decode results.
+
+Regeneration source is in the NiviLog app repository: the isolated
+`integration_test/website_explainer_test.dart`,
+`tool/website_video_storyboards.json`, `tool/generate_explainer_voice.py`,
+and `tool/export_updated_website_video.py`. See `docs/website-demo.md`.
+
+Validation for this refresh: real simulator capture and Dart analysis passed;
+all four MP4s decoded without errors and passed independent codec, dimensions,
+duration, fast-start and audio-headroom checks. Every scene was visually reviewed
+in both aspect ratios. Local speech recognition recovered the intended script
+(with expected brand-name spelling variations); no human listening review is
+claimed. Browser checks cover both language pages at 320–1440px, native playback
+and seeking in both formats, captions/chapters, mutual pausing, and local links.
+Existing update-policy and feedback checks passed.

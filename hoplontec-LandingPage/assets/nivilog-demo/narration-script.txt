@@ -1,15 +1,29 @@
-Meet NiviLog. A little time for you, every day.
+NiviLog — Demo · Version 1.0.3 preview
+English narration · Fictional sample journal · For adults 18+
 
-Keep your meals and everyday moments together in one private journal.
+00:00:00  YOUR EVERYDAY JOURNAL
+Meet NiviLog, your private food and feelings journal. Here is a preview of what is new.
 
-Check in with your mood, energy, and how you're feeling.
+00:00:05  LOG YOUR MEALS
+Describe your meal, then review the foods and portions before saving.
 
-See nutrition estimates from the meals and portions you've logged.
+00:00:10  PERSONALIZED STARTING GOALS
+Use your profile for suggested nutrition goals, with every target open to review and change.
 
-Follow your intake, with daily goals you choose yourself.
+00:00:17  DAILY NUTRITION & GOALS
+Compare logged nutrition with your goals. Targets, limits, and missing food data are clearly distinguished.
 
-Look back on your days, and notice how your feelings change.
+00:00:24  GENTLE REMINDERS
+Choose gentle reminders for meals, water, and how you feel, at times that suit your day.
 
-Explore your nutrition over time, including protein, carbs, fat, and fiber.
+00:00:30  REFLECT OVER TIME
+Look back at your feelings and nutrition trends over seven, thirty, or ninety days.
 
-NiviLog. Free to use. Made for everyday reflection, by Hoplontec.
+00:00:36  SHARE A WELLBEING REPORT
+Review a wellbeing report with nutrition averages, goals, feelings, and your food log, then choose to share it with your healthcare provider.
+
+00:00:45  YOU CHOOSE WHAT TO SHARE
+Saved Apple Health readings are optional in each report. You stay in control of what you share.
+
+00:00:51  A PRODUCT BY HOPLONTEC INC
+NiviLog. Free to use, for adults. A product by Hoplontec.

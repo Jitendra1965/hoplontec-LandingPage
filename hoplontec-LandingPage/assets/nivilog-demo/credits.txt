@@ -20,3 +20,9 @@ The included license copies are production references for future regeneration.
 Music: original synthesized instrumental prepared for the NiviLog preview.
 Typography: rendered with the system's installed Arial fonts; no font files included.
 Video editing and encoding: FFmpeg through imageio-ffmpeg.
+
+December 9, 2026 refresh: version 1.0.3 feature preview.
+Fresh isolated simulator capture; fictional journal and adult reference profile.
+Original af_heart voice, speed 0.98, brand pronunciations and instrumental reused.
+Includes reminders, editable nutrition goals, patterns and wellbeing reports.
+No personal health data was used. See verification.json for final media hashes.
